@@ -113,9 +113,11 @@ The tag push fires both workflows simultaneously.
 
 | Secret | Purpose |
 |---|---|
-| `NUGET_API_KEY_PROD` | NuGet.org API key scoped to `GroupDocs.Viewer.Mcp` |
+| `NUGET_USER` | nuget.org username (profile name, not e-mail) of the account that created the Trusted Publishing policy for `GroupDocs.Viewer.Mcp` |
 | `ES_USERNAME` / `ES_PASSWORD` / `ES_TOTP_SECRET` / `CODE_SIGN_CLIENT_ID` | SSL.com eSigner credentials |
 | `DOCKERHUB_USERNAME` / `DOCKERHUB_TOKEN` | Docker Hub access |
+
+> **NuGet.org Trusted Publishing** — the push uses a temporary API key obtained from the job's GitHub OIDC token, so there is no `NUGET_API_KEY_PROD` secret any more. A policy must exist on nuget.org (user menu → *Trusted Publishing* → *Add*): Package owner `groupdocs`, Repository owner `groupdocs-viewer`, Repository `GroupDocs.Viewer.Mcp`, Workflow file `publish_prod.yml`, environment empty, scope *Push only new package versions* for `GroupDocs.Viewer.Mcp`. `NUGET_USER` is the nuget.org username of the account that created that policy; it must stay a member of the `groupdocs` organization, otherwise nuget.org deactivates the policy.
 
 **Variables**:
 
