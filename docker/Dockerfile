@@ -38,7 +38,8 @@ LABEL org.opencontainers.image.title="GroupDocs.Viewer.Mcp" \
       org.opencontainers.image.description="MCP server exposing GroupDocs.Viewer for .NET as AI-callable tools (RenderPage, GetViewInfo) for Claude, Cursor, GitHub Copilot, and other MCP agents." \
       org.opencontainers.image.version="${VERSION}" \
       org.opencontainers.image.source="https://github.com/groupdocs-viewer/GroupDocs.Viewer.Mcp" \
-      org.opencontainers.image.url="https://www.nuget.org/packages/GroupDocs.Viewer.Mcp" \
+      org.opencontainers.image.url="https://products.groupdocs.com/viewer/mcp/" \
+      org.opencontainers.image.documentation="https://docs.groupdocs.com/viewer/mcp/" \
       org.opencontainers.image.licenses="MIT" \
       org.opencontainers.image.vendor="Aspose Pty Ltd"
 

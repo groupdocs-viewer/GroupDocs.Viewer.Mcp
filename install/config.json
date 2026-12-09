@@ -8,6 +8,8 @@
   "ghcrImage": "ghcr.io/groupdocs-viewer/viewer-net-mcp",
   "dockerHubImage": "groupdocs/viewer-net-mcp",
   "testsRepo": "groupdocs-viewer/GroupDocs.Viewer.Mcp.Tests",
+  "sourceUrl": "https://github.com/groupdocs-viewer/GroupDocs.Viewer.Mcp",
+  "defaultBranch": "master",
   "command": "dnx",
   "args": ["GroupDocs.Viewer.Mcp", "--yes"],
   "env": {
